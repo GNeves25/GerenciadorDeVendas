@@ -1,61 +1,44 @@
 import { Component, OnInit } from '@angular/core';
-import { FormBuilder, FormGroup, Validators } from '@angular/forms';
 import { Router } from '@angular/router';
-import { Product } from '../product.model';
+import { Product, Categoria } from '../product.model';
 import { ProductService } from '../product.service';
-import { EnumCategoria } from '../produt.enum.categoria';
-
-interface Categoria {
-  value: number;
-  viewValue: string;
-}
+import { CategoryService } from '../../category/category.service';
 
 @Component({
   selector: 'app-product-create',
   templateUrl: './product-create.component.html',
   styleUrls: ['./product-create.component.css']
 })
-
 export class ProductCreateComponent implements OnInit {
 
-  produto: Product ={
+  produto: Product = {
     nome: "",
-    quantidade: null,
-    dataDeVencimento: null,
-    categoria: 0
+    quantidade: 0,
+    dataDeVencimento: new Date(),
+    categoriaId: 0
   };
 
-  categorias: Categoria[] = [
-    {value: 0, viewValue: 'Bebidas'},
-    {value: 1, viewValue: 'Carnes'},
-    {value: 2, viewValue: 'FriosELaticinios'},
-    {value: 3, viewValue: 'Higiene'},
-    {value: 4, viewValue: 'Hortifruti'},
-    {value: 5, viewValue: 'Limpeza'},
-    {value: 6, viewValue: 'Matinais'},
-    {value: 7, viewValue: 'Mercearia'},
-    {value: 8, viewValue: 'Padaria'},
-    {value: 9, viewValue: 'PetShop'},
-    {value: 10, viewValue: 'UtilidadesDomesticas'}
-  ];
+  categorias: Categoria[] = [];
 
   constructor(
     private productService: ProductService,
+    private categoryService: CategoryService,
     private router: Router) { }
 
   ngOnInit(): void {
-
+    this.categoryService.read().subscribe(categorias => {
+      this.categorias = categorias;
+    })
   }
 
-  createProduct(): void {    
+  createProduct(): void {
     this.productService.create(this.produto).subscribe(() => {
-    this.productService.showMessage('Produto criado!')
-    this.router.navigate(['/products'])
-  })   
+      this.productService.showMessage('Produto criado!')
+      this.router.navigate(['/products'])
+    })
   }
 
   cancel(): void {
     this.router.navigate(['/products'])
   }
-  
 }

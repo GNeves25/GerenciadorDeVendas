@@ -11,5 +11,12 @@ namespace GerenciadorDeVendas.Infrastructure.Data
         }
 
         public DbSet<Produto> Produto { get; set; }
+        public DbSet<Categoria> Categorias { get; set; }
+
+        protected override void OnModelCreating(ModelBuilder modelBuilder)
+        {
+            base.OnModelCreating(modelBuilder);
+            modelBuilder.ApplyConfigurationsFromAssembly(typeof(GerenciadorDeVendasContext).Assembly);
+        }
     }
 }

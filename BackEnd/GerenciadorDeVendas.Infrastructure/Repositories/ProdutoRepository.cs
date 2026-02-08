@@ -22,12 +22,12 @@ namespace GerenciadorDeVendas.Infrastructure.Repositories
 
         public async Task<Produto> FindByIdAsync(int id)
         {
-            return await _context.Produto.FindAsync(id);
+            return await _context.Produto.Include(p => p.Categoria).FirstOrDefaultAsync(p => p.Id == id);
         }
 
         public async Task<IEnumerable<Produto>> ListAsync()
         {
-            return await _context.Produto.ToListAsync();
+            return await _context.Produto.Include(p => p.Categoria).ToListAsync();
         }
 
         public bool ProdutoExists(int id)

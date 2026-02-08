@@ -1,0 +1,13 @@
+version: '3.4'
+
+services:
+  gerenciadordevendas-db:
+    image: postgres:15-alpine
+    environment:
+      - POSTGRES_DB=GerenciadorDeVendas
+      - POSTGRES_USER=postgres
+      - POSTGRES_PASSWORD=postgres
+    ports:
+      - "5433:5432"
+    volumes:
+      - ./.containers/database:/var/lib/postgresql/data

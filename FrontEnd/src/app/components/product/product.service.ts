@@ -1,6 +1,6 @@
 import { HttpClient, HttpHeaders } from '@angular/common/http';
 import { Injectable } from '@angular/core';
-import { MatSnackBar} from '@angular/material/snack-bar';
+import { MatSnackBar } from '@angular/material/snack-bar';
 import { Observable } from 'rxjs';
 import { Product } from './product.model';
 
@@ -36,8 +36,8 @@ export class ProductService {
   }
 
   update(product: Product): Observable<Product> {
-    const url = `${this.baseUrl}/${product.id}`;
-    return this.http.put<Product>(url,product);
+    const url = `${this.baseUrl}/${product.codigo}`;
+    return this.http.put<Product>(url, product);
   }
 
   delete(id: number): Observable<Product> {

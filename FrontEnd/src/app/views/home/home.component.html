@@ -1,8 +1,121 @@
-<mat-card>
-    <mat-card-title class="title">
-        Bem Vindo
-    </mat-card-title>
-    <mat-card-subtitle class="subtitle">
-        Crud para estudos da integração C# e Angular.
-    </mat-card-subtitle>
-</mat-card>
+<div class="dashboard-container">
+    <div class="dashboard-header">
+        <h1>Dashboard</h1>
+        <p>Visão geral do sistema de gerenciamento.</p>
+    </div>
+
+    <div class="dashboard-cards">
+        <mat-card class="dashboard-card card-total">
+            <mat-card-header>
+                <mat-card-title>Total Produtos</mat-card-title>
+                <mat-icon>inventory_2</mat-icon>
+            </mat-card-header>
+            <mat-card-content>
+                <div class="card-value">{{ totalProdutos }}</div>
+                <div class="card-label">Cadastrados</div>
+            </mat-card-content>
+        </mat-card>
+
+        <mat-card class="dashboard-card card-warning">
+            <mat-card-header>
+                <mat-card-title>Baixo Estoque</mat-card-title>
+                <mat-icon>warning</mat-icon>
+            </mat-card-header>
+            <mat-card-content>
+                <div class="card-value">{{ baixoEstoque }}</div>
+                <div class="card-label">Produtos < 10 un.</div>
+            </mat-card-content>
+        </mat-card>
+
+        <mat-card class="dashboard-card card-danger">
+            <mat-card-header>
+                <mat-card-title>A Vencer</mat-card-title>
+                <mat-icon>event_busy</mat-icon>
+            </mat-card-header>
+            <mat-card-content>
+                <div class="card-value">{{ produtosVencendo }}</div>
+                <div class="card-label">Próximos 30 dias</div>
+            </mat-card-content>
+        </mat-card>
+
+        <mat-card class="dashboard-card card-info">
+            <mat-card-header>
+                <mat-card-title>Categorias</mat-card-title>
+                <mat-icon>category</mat-icon>
+            </mat-card-header>
+            <mat-card-content>
+                <div class="card-value">{{ categoriasAtivas }}</div>
+                <div class="card-label">Ativas</div>
+            </mat-card-content>
+        </mat-card>
+    </div>
+
+    <!-- Charts Section -->
+    <div class="charts-container">
+        <!-- Bar Chart -->
+        <mat-card class="chart-card">
+            <mat-card-header>
+                <mat-card-title>Produtos por Categoria</mat-card-title>
+            </mat-card-header>
+            <mat-card-content>
+                <div class="chart-wrapper">
+                    <canvas baseChart [datasets]="barChartData" [labels]="barChartLabels" [options]="barChartOptions"
+                        [plugins]="barChartPlugins" [legend]="barChartLegend" [chartType]="barChartType">
+                    </canvas>
+                </div>
+            </mat-card-content>
+        </mat-card>
+
+        <!-- Pie/Doughnut Chart -->
+        <mat-card class="chart-card">
+            <mat-card-header>
+                <mat-card-title>Saúde do Estoque</mat-card-title>
+            </mat-card-header>
+            <mat-card-content>
+                <div class="chart-wrapper">
+                    <canvas baseChart [data]="pieChartData" [labels]="pieChartLabels" [chartType]="pieChartType"
+                        [options]="pieChartOptions" [plugins]="pieChartPlugins" [colors]="pieChartColors"
+                        [legend]="pieChartLegend">
+                    </canvas>
+                </div>
+            </mat-card-content>
+        </mat-card>
+    </div>
+
+    <!-- Tabela de Produtos Recentes -->
+    <mat-card class="recent-products-card">
+        <mat-card-header>
+            <mat-card-title>Produtos Recentes</mat-card-title>
+        </mat-card-header>
+        <mat-card-content>
+            <table mat-table [dataSource]="products" class="full-width-table">
+                <!-- Id Column -->
+                <ng-container matColumnDef="codigo">
+                    <th mat-header-cell *matHeaderCellDef>Código</th>
+                    <td mat-cell *matCellDef="let row">{{row.codigo}}</td>
+                </ng-container>
+
+                <!-- Name Column -->
+                <ng-container matColumnDef="nome">
+                    <th mat-header-cell *matHeaderCellDef>Nome</th>
+                    <td mat-cell *matCellDef="let row">{{row.nome}}</td>
+                </ng-container>
+
+                <!-- Qtd Column -->
+                <ng-container matColumnDef="quantidade">
+                    <th mat-header-cell *matHeaderCellDef>Qtd.</th>
+                    <td mat-cell *matCellDef="let row">{{row.quantidade}}</td>
+                </ng-container>
+
+                <!-- Date Column -->
+                <ng-container matColumnDef="vencimento">
+                    <th mat-header-cell *matHeaderCellDef>Vencimento</th>
+                    <td mat-cell *matCellDef="let row">{{row.dataDeVencimento | date:'dd/MM/yyyy'}}</td>
+                </ng-container>
+
+                <tr mat-header-row *matHeaderRowDef="displayedColumns"></tr>
+                <tr mat-row *matRowDef="let row; columns: displayedColumns;"></tr>
+            </table>
+        </mat-card-content>
+    </mat-card>
+</div>

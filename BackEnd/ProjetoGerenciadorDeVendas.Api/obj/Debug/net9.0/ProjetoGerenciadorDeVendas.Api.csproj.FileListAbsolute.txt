@@ -132,3 +132,4 @@
 /Users/guilhermeneves/Documents/Git/GerenciadorDeVendas/BackEnd/ProjetoGerenciadorDeVendas.Api/obj/Debug/net9.0/ProjetoGerenciadorDeVendas.Api.pdb
 /Users/guilhermeneves/Documents/Git/GerenciadorDeVendas/BackEnd/ProjetoGerenciadorDeVendas.Api/obj/Debug/net9.0/ProjetoGerenciadorDeVendas.Api.genruntimeconfig.cache
 /Users/guilhermeneves/Documents/Git/GerenciadorDeVendas/BackEnd/ProjetoGerenciadorDeVendas.Api/obj/Debug/net9.0/ref/ProjetoGerenciadorDeVendas.Api.dll
+/Users/guilhermeneves/Documents/Git/GerenciadorDeVendas/BackEnd/ProjetoGerenciadorDeVendas.Api/obj/Debug/net9.0/ProjetoGerenciadorDeVendas.Api.sourcelink.json

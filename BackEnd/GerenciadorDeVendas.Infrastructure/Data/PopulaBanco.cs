@@ -1,5 +1,4 @@
 ﻿using GerenciadorDeVendas.Domain.Entities;
-using GerenciadorDeVendas.Domain.Entities.Enums;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -18,16 +17,44 @@ namespace GerenciadorDeVendas.Infrastructure.Data
 
         public void Popular()
         {
-            var rand = new Random();
+            if (_context.Categorias.Any())
+            {
+                return;
+            }
+
+            var categorias = new List<Categoria>
+            {
+                new Categoria("Padaria"),
+                new Categoria("Carnes"),
+                new Categoria("Mercearia"),
+                new Categoria("Matinais"),
+                new Categoria("Frios e Laticínios"),
+                new Categoria("Bebidas"),
+                new Categoria("Utilidades Domésticas"),
+                new Categoria("Limpeza"),
+                new Categoria("Higiene"),
+                new Categoria("Hortifruti"),
+                new Categoria("PetShop")
+            };
+
+            _context.Categorias.AddRange(categorias);
+            _context.SaveChanges();
 
             if (_context.Produto.Any())
             {
                 return;
             }
 
+            var rand = new Random();
             for (int i = 0; i < 1000; i++)
             {
-                _context.Produto.AddRange(new Produto("PRODUTO_" + i, rand.Next(1, 100), new DateTime(rand.Next(2021, 2030), rand.Next(1, 12), rand.Next(1, 28)), (EnumCategoria)rand.Next(0, 10)));
+                var categoriaAleatoria = categorias[rand.Next(categorias.Count)];
+                _context.Produto.Add(new Produto(
+                    "PRODUTO_" + i, 
+                    rand.Next(1, 100), 
+                    DateTime.SpecifyKind(new DateTime(rand.Next(2021, 2030), rand.Next(1, 12), rand.Next(1, 28)), DateTimeKind.Utc), 
+                    categoriaAleatoria.Id
+                ));
             }
             _context.SaveChanges();
         }

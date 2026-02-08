@@ -9,6 +9,7 @@ using GerenciadorDeVendas.Infrastructure.Data;
 using GerenciadorDeVendas.Domain.Entities;
 using GerenciadorDeVendas.Application.Services;
 using GerenciadorDeVendas.Application.Interfaces;
+using ProjetoGerenciadorDeVendas.Api.Models;
 
 namespace ProjetoGerenciadorDeVendas.Api.Controllers
 {
@@ -24,13 +25,22 @@ namespace ProjetoGerenciadorDeVendas.Api.Controllers
         }
 
         [HttpGet]
-        public async Task<IEnumerable<Produto>> GetAllProdutosAsync()
+        public async Task<IEnumerable<ProdutoDto>> GetAllProdutosAsync()
         {
-            return await _produtoService.ListAsync();
+            var produtos = await _produtoService.ListAsync();
+            return produtos.Select(p => new ProdutoDto
+            {
+                Codigo = p.Id,
+                Nome = p.Nome,
+                Quantidade = p.Quantidade,
+                DataDeVencimento = p.DataDeVencimento,
+                CategoriaId = p.CategoriaId,
+                Categoria = p.Categoria != null ? new CategoriaDto { Codigo = p.Categoria.Id, Nome = p.Categoria.Nome } : null
+            });
         }
         
         [HttpGet("{id}")]        
-        public async Task<ActionResult<Produto>> GetProduto(int id)
+        public async Task<ActionResult<ProdutoDto>> GetProduto(int id)
         {
             var produto = await _produtoService.FindByIdAsync(id);
 
@@ -39,16 +49,33 @@ namespace ProjetoGerenciadorDeVendas.Api.Controllers
                 return NotFound();
             }
 
-            return produto;
+            return new ProdutoDto
+            {
+                Codigo = produto.Id,
+                Nome = produto.Nome,
+                Quantidade = produto.Quantidade,
+                DataDeVencimento = produto.DataDeVencimento,
+                CategoriaId = produto.CategoriaId,
+                Categoria = produto.Categoria != null ? new CategoriaDto { Codigo = produto.Categoria.Id, Nome = produto.Categoria.Nome } : null
+            };
         }
 
         [HttpPut("{id}")]
-        public IActionResult PutProduto(int id, Produto produto)
+        public IActionResult PutProduto(int id, ProdutoDto produtoDto)
         {
-            if (id != produto.Id)
+            if (id != produtoDto.Codigo)
             {
                 return BadRequest();
             }
+
+            var produto = new Produto
+            {
+                Id = produtoDto.Codigo,
+                Nome = produtoDto.Nome,
+                Quantidade = produtoDto.Quantidade,
+                DataDeVencimento = produtoDto.DataDeVencimento,
+                CategoriaId = produtoDto.CategoriaId
+            };
 
             try
             {
@@ -70,15 +97,25 @@ namespace ProjetoGerenciadorDeVendas.Api.Controllers
         }
 
         [HttpPost]
-        public async Task<ActionResult<Produto>> PostProduto(Produto produto)
+        public async Task<ActionResult<ProdutoDto>> PostProduto(ProdutoDto produtoDto)
         {
+            var produto = new Produto
+            {
+                Nome = produtoDto.Nome,
+                Quantidade = produtoDto.Quantidade,
+                DataDeVencimento = produtoDto.DataDeVencimento,
+                CategoriaId = produtoDto.CategoriaId
+            };
+
             await _produtoService.AddAsync(produto);
 
-            return CreatedAtAction("GetProduto", new { id = produto.Id }, produto);
+            produtoDto.Codigo = produto.Id;
+
+            return CreatedAtAction("GetProduto", new { id = produto.Id }, produtoDto);
         }
 
         [HttpDelete("{id}")]
-        public async Task<ActionResult<Produto>> DeleteProduto(int id)
+        public async Task<ActionResult<ProdutoDto>> DeleteProduto(int id)
         {
             var produto = await _produtoService.FindByIdAsync(id);
             if (produto == null)

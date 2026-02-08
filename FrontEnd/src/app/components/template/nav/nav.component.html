@@ -1,17 +1,30 @@
 <mat-sidenav-container class="container">
-    <mat-sidenav class="sidenav" mode="side" opened fixedInViewport="true" fixedTopGap="64">
+    <mat-sidenav class="sidenav" mode="side" opened="true" [class.collapsed]="!isOpen" fixedInViewport="true"
+        fixedTopGap="64">
         <mat-nav-list class="nav-list">
             <a mat-list-item routerLink="/">
                 <i class="material-icons"> home </i>
-                Inicio
+                <span class="nav-label">Inicio</span>
             </a>
             <a mat-list-item routerLink="/products">
                 <i class="material-icons"> store </i>
-                Produtos
+                <span class="nav-label">Produtos</span>
+            </a>
+            <a mat-list-item routerLink="/categories">
+                <i class="material-icons"> category </i>
+                <span class="nav-label">Categorias</span>
+            </a>
+            <a mat-list-item routerLink="/reports">
+                <i class="material-icons"> assessment </i>
+                <span class="nav-label">Relatórios</span>
             </a>
         </mat-nav-list>
     </mat-sidenav>
-    <mat-sidenav-content class="content">
+    <mat-sidenav-content class="content" [class.content-collapsed]="!isOpen">
         <router-outlet></router-outlet>
+
+        <button mat-fab class="fab-add-product" routerLink="/products/create">
+            <i class="material-icons">add</i>
+        </button>
     </mat-sidenav-content>
 </mat-sidenav-container>

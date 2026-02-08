@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ProjetoGerenciadorDeVendas.Api")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+51f950aea214d52b8456018d50ddc157746fc296")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d0675b620b21f2652fc66c4a70305129ed607491")]
 [assembly: System.Reflection.AssemblyProductAttribute("ProjetoGerenciadorDeVendas.Api")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ProjetoGerenciadorDeVendas.Api")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

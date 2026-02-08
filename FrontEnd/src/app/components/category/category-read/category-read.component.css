@@ -1,0 +1,12 @@
+table {
+    width: 100%;
+}
+
+.edit>i {
+    color: #2DB81A;
+    margin-right: 10px;
+}
+
+.delete>i {
+    color: #E35E6B;
+}

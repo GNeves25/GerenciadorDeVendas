@@ -4,8 +4,13 @@ import { NgModule } from '@angular/core';
 import { RouterModule, Routes } from '@angular/router';
 
 import { HomeComponent } from './views/home/home.component';
-import { ProductCrudComponent } from'./views/product-crud/product-crud.component'
+import { ProductCrudComponent } from './views/product-crud/product-crud.component'
 import { ProductCreateComponent } from './components/product/product-create/product-create.component';
+import { CategoryCrudComponent } from './views/category-crud/category-crud.component';
+import { CategoryCreateComponent } from './components/category/category-create/category-create.component';
+import { CategoryUpdateComponent } from './components/category/category-update/category-update.component';
+import { CategoryDeleteComponent } from './components/category/category-delete/category-delete.component';
+import { ReportsComponent } from './views/reports/reports.component';
 
 const routes: Routes = [{
   path: "",
@@ -21,11 +26,31 @@ const routes: Routes = [{
 },
 {
   path: "products/update/:id",
-  component: ProductUpdateComponent 
+  component: ProductUpdateComponent
 },
 {
   path: "products/delete/:id",
   component: ProductDeleteComponent
+},
+{
+  path: "categories",
+  component: CategoryCrudComponent
+},
+{
+  path: "categories/create",
+  component: CategoryCreateComponent
+},
+{
+  path: "categories/update/:id",
+  component: CategoryUpdateComponent
+},
+{
+  path: "categories/delete/:id",
+  component: CategoryDeleteComponent
+},
+{
+  path: "reports",
+  component: ReportsComponent
 }
 ];
 

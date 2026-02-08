@@ -458,3 +458,4 @@
 /Users/guilhermeneves/Documents/Git/GerenciadorDeVendas/BackEnd/GerenciadorDeVendas.Tests/bin/Debug/net9.0/runtimes/win/lib/net9.0/System.Diagnostics.EventLog.dll
 /Users/guilhermeneves/Documents/Git/GerenciadorDeVendas/BackEnd/GerenciadorDeVendas.Tests/obj/Debug/net9.0/MvcTestingAppManifest.json
 /Users/guilhermeneves/Documents/Git/GerenciadorDeVendas/BackEnd/GerenciadorDeVendas.Tests/bin/Debug/net9.0/Microsoft.EntityFrameworkCore.InMemory.dll
+/Users/guilhermeneves/Documents/Git/GerenciadorDeVendas/BackEnd/GerenciadorDeVendas.Tests/obj/Debug/net9.0/GerenciadorDeVendas.Tests.sourcelink.json

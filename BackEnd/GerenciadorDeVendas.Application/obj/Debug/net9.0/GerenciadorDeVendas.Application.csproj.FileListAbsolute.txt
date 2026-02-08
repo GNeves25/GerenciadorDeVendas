@@ -13,3 +13,4 @@
 /Users/guilhermeneves/Documents/Git/GerenciadorDeVendas/BackEnd/GerenciadorDeVendas.Application/obj/Debug/net9.0/refint/GerenciadorDeVendas.Application.dll
 /Users/guilhermeneves/Documents/Git/GerenciadorDeVendas/BackEnd/GerenciadorDeVendas.Application/obj/Debug/net9.0/GerenciadorDeVendas.Application.pdb
 /Users/guilhermeneves/Documents/Git/GerenciadorDeVendas/BackEnd/GerenciadorDeVendas.Application/obj/Debug/net9.0/ref/GerenciadorDeVendas.Application.dll
+/Users/guilhermeneves/Documents/Git/GerenciadorDeVendas/BackEnd/GerenciadorDeVendas.Application/obj/Debug/net9.0/GerenciadorDeVendas.Application.sourcelink.json

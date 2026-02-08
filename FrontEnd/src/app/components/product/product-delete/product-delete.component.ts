@@ -30,7 +30,7 @@ export class ProductDeleteComponent implements OnInit {
   }
 
   deleteProduct(): void {
-    this.productService.delete(this.produto.id).subscribe(() => {
+    this.productService.delete(this.produto.codigo!).subscribe(() => {
       this.productService.showMessage('Produto Deletado com Sucesso')
       this.router.navigate(["/products"]);
     })
@@ -41,17 +41,17 @@ export class ProductDeleteComponent implements OnInit {
   }
 
   categorias: Categoria[] = [
-    {value: EnumCategoria.Bebidas.toString(), viewValue: 'Bebidas'},
-    {value: EnumCategoria.Carnes.toString(), viewValue: 'Carnes'},
-    {value: EnumCategoria.FriosELaticinios.toString(), viewValue: 'FriosELaticinios'},
-    {value: EnumCategoria.Higiene.toString(), viewValue: 'Higiene'},
-    {value: EnumCategoria.Hortifruti.toString(), viewValue: 'Hortifruti'},
-    {value: EnumCategoria.Limpeza.toString(), viewValue: 'Limpeza'},
-    {value: EnumCategoria.Matinais.toString(), viewValue: 'Matinais'},
-    {value: EnumCategoria.Mercearia.toString(), viewValue: 'Mercearia'},
-    {value: EnumCategoria.Padaria.toString(), viewValue: 'Padaria'},
-    {value: EnumCategoria.PetShop.toString(), viewValue: 'PetShop'},
-    {value: EnumCategoria.UtilidadesDomesticas.toString(), viewValue: 'UtilidadesDomesticas'}
+    { value: EnumCategoria.Bebidas.toString(), viewValue: 'Bebidas' },
+    { value: EnumCategoria.Carnes.toString(), viewValue: 'Carnes' },
+    { value: EnumCategoria.FriosELaticinios.toString(), viewValue: 'FriosELaticinios' },
+    { value: EnumCategoria.Higiene.toString(), viewValue: 'Higiene' },
+    { value: EnumCategoria.Hortifruti.toString(), viewValue: 'Hortifruti' },
+    { value: EnumCategoria.Limpeza.toString(), viewValue: 'Limpeza' },
+    { value: EnumCategoria.Matinais.toString(), viewValue: 'Matinais' },
+    { value: EnumCategoria.Mercearia.toString(), viewValue: 'Mercearia' },
+    { value: EnumCategoria.Padaria.toString(), viewValue: 'Padaria' },
+    { value: EnumCategoria.PetShop.toString(), viewValue: 'PetShop' },
+    { value: EnumCategoria.UtilidadesDomesticas.toString(), viewValue: 'UtilidadesDomesticas' }
   ];
 
 }

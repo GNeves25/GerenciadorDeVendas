@@ -1,4 +1,5 @@
 import { Component, OnInit } from '@angular/core';
+import { HeaderService } from './header.service';
 
 @Component({
   selector: 'app-header',
@@ -7,9 +8,18 @@ import { Component, OnInit } from '@angular/core';
 })
 export class HeaderComponent implements OnInit {
 
-  constructor() { }
+  isSidebarOpen: boolean = true;
+
+  constructor(private headerService: HeaderService) { }
 
   ngOnInit(): void {
+    this.headerService.isOpen.subscribe(isOpen => {
+      this.isSidebarOpen = isOpen;
+    })
+  }
+
+  toggleSidebar(): void {
+    this.headerService.toggle();
   }
 
 }

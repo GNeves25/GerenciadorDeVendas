@@ -1,16 +1,73 @@
+/* Header Styles */
 .header {
     display: flex;
     align-items: center;
+    padding: 0;
+    /* Remove default padding to align icon with edge */
+    border-bottom: 1px solid #ccc;
+    background-color: #fff;
+    /* Ensure bg is white for border visibility */
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
 }
 
-.header i {    
-    size: 100px;
-    margin-top: 10px;
-    margin-left: 50px;
+/* No header-collapsed padding needed on .header anymore */
+
+.header a {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: #333;
+}
+
+.header .logo {
+    max-height: 40px;
+    margin-right: 10px;
+}
+
+/* Icon Container for perfect alignment with Sidebar */
+.header .toggle-icon {
+    display: flex;
+    align-items: center;
+    height: 64px;
+    /* Match toolbar height */
+
+    /* Animation matches Sidebar */
+    transition: width 0.3s ease-in-out, padding-left 0.3s ease-in-out;
+
+    /* Expanded State (Default) */
+    width: 250px;
+    padding-left: 0;
+    justify-content: center;
+
+    cursor: pointer;
+    box-sizing: border-box;
+}
+
+.header.header-collapsed .toggle-icon {
+    /* Collapsed State */
+    width: 65px;
+    padding-left: 0;
+    justify-content: center;
+}
+
+.header .toggle-icon i {
+    font-size: 24px;
+    /* Standard Size */
+    margin: 0;
+    /* Remove margins */
 }
 
 .header .title {
-    font-size: 1.7rem;
-    margin-left: 100px;
+    font-size: 1.5rem;
+    font-weight: 500;
+    line-height: 1;
+    /* Ensure line-height doesn't offset */
+    flex-grow: 1;
+    /* Occupy remaining space */
+    text-align: center;
+    /* Center the text */
 }
-

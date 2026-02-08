@@ -1,16 +1,161 @@
-.title {
-    font-size: 3rem;
-    font-weight: 800;
+.dashboard-container {
+    padding: 20px;
+}
+
+.dashboard-header h1 {
+    font-size: 2.5rem;
+    font-weight: 300;
+    margin-bottom: 0.5rem;
+    color: #333;
+}
+
+.dashboard-header p {
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.dashboard-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.dashboard-card {
+    flex: 1;
+    min-width: 250px;
+    border-radius: 8px;
+    color: #fff;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s;
+}
+
+.dashboard-card:hover {
+    transform: translateY(-5px);
+}
+
+.dashboard-card mat-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 16px 0;
+}
+
+.dashboard-card mat-card-title {
+    font-size: 1.2rem;
+    font-weight: 500;
+    margin: 0;
+}
+
+.dashboard-card mat-icon {
+    font-size: 2rem;
+    width: auto;
+    height: auto;
+    opacity: 0.8;
+}
+
+.dashboard-card mat-card-content {
+    padding: 10px 16px 20px;
+    text-align: center;
+}
+
+.card-value {
+    font-size: 3.5rem;
+    font-weight: 700;
     line-height: 1.2;
-    margin-left: 10px;
+    margin-bottom: 10px;
 }
 
-.subtitle {
-    margin-top: 10px;
-    font-size: 1.1rem;
-    margin-left: 10px;
+@media (max-width: 600px) {
+    .dashboard-cards {
+        flex-direction: column;
+    }
 }
 
-mat-card{
-    background: linear-gradient(to right,
-    rgb(0, 81, 255) 0.5%, rgb(255, 255, 255) 0.2% 100%)}
+.card-label {
+    font-size: 0.9rem;
+    opacity: 0.9;
+    margin-top: 5px;
+}
+
+/* Card Themes */
+.card-total {
+    background: linear-gradient(45deg, #321fdb, #5e4bd6);
+    /* Blue */
+}
+
+.card-warning {
+    background: linear-gradient(45deg, #f9b115, #f6cc68);
+    /* Yellow */
+    color: #fff;
+    /* Ensure text is readable */
+}
+
+.card-danger {
+    background: linear-gradient(45deg, #e55353, #d93737);
+    /* Red */
+}
+
+.card-info {
+    background: linear-gradient(45deg, #39f, #2982cc);
+    /* Light Blue */
+}
+
+/* Table Styles */
+.recent-products-card {
+    margin-top: 20px;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.full-width-table {
+    width: 100%;
+}
+
+th.mat-header-cell {
+    font-weight: 700;
+    font-size: 1rem;
+    color: #333;
+    padding: 16px;
+}
+
+td.mat-cell {
+    padding: 16px;
+    font-size: 0.95rem;
+    color: #555;
+    border-bottom: 1px solid #eee;
+}
+
+tr.mat-row:hover {
+    background-color: #f9f9f9;
+}
+
+/* Chart Styles */
+.charts-container {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+    margin-bottom: 30px;
+    align-items: stretch;
+    /* Ensure equal height */
+}
+
+.chart-card {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.chart-wrapper {
+    position: relative;
+    height: 400px !important;
+    /* Fixed height for "Increase" request */
+    width: 100%;
+}
+
+@media (max-width: 900px) {
+    .charts-container {
+        grid-template-columns: 1fr;
+    }
+}

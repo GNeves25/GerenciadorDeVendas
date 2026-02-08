@@ -1,7 +1,7 @@
 import { ActivatedRoute, Router } from '@angular/router';
 import { ProductService } from './../product.service';
 import { Product } from './../product.model';
-import { Component, ViewChild} from '@angular/core';
+import { Component, ViewChild } from '@angular/core';
 import { OnInit } from '@angular/core';
 import { MatDialog, MatDialogConfig } from '@angular/material/dialog';
 import { MatPaginator, PageEvent } from '@angular/material/paginator';
@@ -16,9 +16,8 @@ import { DataSource } from '@angular/cdk/collections';
 })
 export class ProductReadComponent implements OnInit {
   produtos: Product[]
-  dadosProdutos = this.productService.read().subscribe(produtos => { this.produtos = produtos});
-  dataSource = new MatTableDataSource([this.dadosProdutos]);  
-  displayedColumns = ['id', 'nome', 'quantidade', 'dataDeVencimento', 'categoria', 'acao'];
+  dataSource: MatTableDataSource<Product>;
+  displayedColumns = ['codigo', 'nome', 'quantidade', 'dataDeVencimento', 'categoria', 'acao'];
 
   @ViewChild(MatSort) sort: MatSort;
   @ViewChild(MatPaginator) paginator: MatPaginator;
@@ -27,12 +26,15 @@ export class ProductReadComponent implements OnInit {
   constructor(
     private productService: ProductService,
     public dialog: MatDialog
-  ) {} 
+  ) { }
 
-  ngOnInit(): void {    
-    this.dataSource.sort = this.sort;
-    this.dataSource.paginator = this.paginator;
-
+  ngOnInit(): void {
+    this.productService.read().subscribe(products => {
+      this.produtos = products;
+      this.dataSource = new MatTableDataSource(products);
+      this.dataSource.paginator = this.paginator;
+      this.dataSource.sort = this.sort;
+    });
   }
 
   length = 100;

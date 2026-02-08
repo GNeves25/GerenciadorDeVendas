@@ -348,3 +348,6 @@ testem.log
 .DS_Store
 Thumbs.db
 
+
+# Security - Local Development Settings
+**/appsettings.Development.json

@@ -1,25 +1,52 @@
-<mat-card>
-    <mat-card-title>Novo Produto</mat-card-title>
-    <form>
-        <mat-form-field>
-            <input matInput placeholder="Nome" [(ngModel)]="produto.nome" name="nome" required />
-        </mat-form-field>
-        <mat-form-field>
-            <input matInput placeholder="Quantidade" [(ngModel)]="produto.quantidade" name="quantidade" required />
-        </mat-form-field>
-        <mat-form-field>
-            <input matInput placeholder="Data De Vencimento" [(ngModel)]="produto.dataDeVencimento"
-                name="dataDeVencimento" required />
-        </mat-form-field>
-        <mat-form-field appearance="fill">
-            <mat-label>Categoria</mat-label>
-            <mat-select>
-                <mat-option *ngFor="let categoria of categorias" [value]="categoria.value" name="categoria" required>
-                    {{categoria.viewValue}}
-                </mat-option>
-            </mat-select>
-        </mat-form-field>
-    </form>
-    <button mat-raised-button (click)="createProduct()" color="primary">Salvar</button>
-    <button mat-raised-button (click)="cancel()">Cancelar</button>
-</mat-card>
+<div class="product-form-container">
+    <mat-card class="product-card">
+        <mat-card-header>
+            <mat-card-title>Novo Produto</mat-card-title>
+            <mat-card-subtitle>Preencha os dados do novo item</mat-card-subtitle>
+        </mat-card-header>
+
+        <form>
+            <!-- Nome (Full Width) -->
+            <mat-form-field appearance="outline" class="full-width">
+                <mat-label>Nome do Produto</mat-label>
+                <input matInput [(ngModel)]="produto.nome" name="nome" placeholder="Ex: Detergente" required>
+            </mat-form-field>
+
+            <div class="row">
+                <!-- Quantidade -->
+                <mat-form-field appearance="outline">
+                    <mat-label>Quantidade</mat-label>
+                    <input matInput type="number" [(ngModel)]="produto.quantidade" name="quantidade" required>
+                </mat-form-field>
+
+                <!-- Data -->
+                <mat-form-field appearance="outline">
+                    <mat-label>Data de Vencimento</mat-label>
+                    <input matInput [matDatepicker]="picker" [(ngModel)]="produto.dataDeVencimento"
+                        name="dataDeVencimento" required>
+                    <mat-datepicker-toggle matSuffix [for]="picker"></mat-datepicker-toggle>
+                    <mat-datepicker #picker></mat-datepicker>
+                </mat-form-field>
+            </div>
+
+            <!-- Categoria (Full Width) -->
+            <mat-form-field appearance="outline" class="full-width">
+                <mat-label>Categoria</mat-label>
+                <mat-select [(ngModel)]="produto.categoriaId" name="categoriaId" required>
+                    <mat-option *ngFor="let categoria of categorias" [value]="categoria.codigo">
+                        {{categoria.nome}}
+                    </mat-option>
+                </mat-select>
+            </mat-form-field>
+
+        </form>
+
+        <mat-card-actions align="end">
+            <button mat-button (click)="cancel()" color="warn">Cancelar</button>
+            <button mat-raised-button (click)="createProduct()" color="primary" [disabled]="!produto.nome">
+                <mat-icon>save</mat-icon>
+                Salvar
+            </button>
+        </mat-card-actions>
+    </mat-card>
+</div>

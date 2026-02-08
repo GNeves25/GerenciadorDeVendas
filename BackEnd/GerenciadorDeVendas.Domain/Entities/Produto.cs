@@ -1,5 +1,4 @@
-﻿using GerenciadorDeVendas.Domain.Entities.Enums;
-using System;
+﻿using System;
 using System.Collections.Generic;
 using System.ComponentModel.DataAnnotations.Schema;
 using System.Linq;
@@ -16,17 +15,19 @@ namespace GerenciadorDeVendas.Domain.Entities
         public int Quantidade { get; set; }
         [Column("DATA_DE_VENCIMENTO")]
         public DateTime DataDeVencimento { get; set; }
-        [Column("CATEGORIA")]
-        public EnumCategoria Categoria { get; set; }
+        
+        [Column("CATEGORIA_ID")]
+        public int CategoriaId { get; set; }
+        public virtual Categoria Categoria { get; set; }
 
         public Produto() {}
 
-        public Produto(string nome, int quantidade, DateTime dataDeVencimento, EnumCategoria categoria)
+        public Produto(string nome, int quantidade, DateTime dataDeVencimento, int categoriaId)
         {
             Nome = nome;
             Quantidade = quantidade;
             DataDeVencimento = dataDeVencimento;
-            Categoria = categoria;
+            CategoriaId = categoriaId;
         }
 
         public bool VerificaDataDeValidade(Produto produto)

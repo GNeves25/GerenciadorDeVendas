@@ -10,3 +10,4 @@
 /Users/guilhermeneves/Documents/Git/GerenciadorDeVendas/BackEnd/GerenciadorDeVendas.Domain/obj/Debug/net9.0/refint/GerenciadorDeVendas.Domain.dll
 /Users/guilhermeneves/Documents/Git/GerenciadorDeVendas/BackEnd/GerenciadorDeVendas.Domain/obj/Debug/net9.0/GerenciadorDeVendas.Domain.pdb
 /Users/guilhermeneves/Documents/Git/GerenciadorDeVendas/BackEnd/GerenciadorDeVendas.Domain/obj/Debug/net9.0/ref/GerenciadorDeVendas.Domain.dll
+/Users/guilhermeneves/Documents/Git/GerenciadorDeVendas/BackEnd/GerenciadorDeVendas.Domain/obj/Debug/net9.0/GerenciadorDeVendas.Domain.sourcelink.json

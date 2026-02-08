@@ -1,0 +1,48 @@
+<div class="header mat-elevation-z4">
+    <h1>Relatórios</h1>
+    <p>Exportação de dados do sistema</p>
+</div>
+
+<div class="reports-container">
+    <mat-card class="report-card mat-elevation-z4">
+        <mat-card-header>
+            <mat-icon mat-card-avatar>inventory_2</mat-icon>
+            <mat-card-title>Produtos</mat-card-title>
+            <mat-card-subtitle>Exportar lista completa</mat-card-subtitle>
+        </mat-card-header>
+        <mat-card-content>
+            <p>Gera um arquivo PDF contendo todos os produtos cadastrados, incluindo estoque e categorias.</p>
+        </mat-card-content>
+        <mat-card-actions>
+            <button mat-stroked-button color="primary" (click)="exportProductsXML()" style="margin-right: 10px;">
+                <mat-icon>code</mat-icon>
+                Baixar XML
+            </button>
+            <button mat-raised-button color="primary" (click)="exportProductsPDF()">
+                <mat-icon>picture_as_pdf</mat-icon>
+                Baixar PDF
+            </button>
+        </mat-card-actions>
+    </mat-card>
+
+    <mat-card class="report-card mat-elevation-z4">
+        <mat-card-header>
+            <mat-icon mat-card-avatar>category</mat-icon>
+            <mat-card-title>Categorias</mat-card-title>
+            <mat-card-subtitle>Exportar lista de categorias</mat-card-subtitle>
+        </mat-card-header>
+        <mat-card-content>
+            <p>Gera um arquivo PDF listando todas as categorias ativas no sistema.</p>
+        </mat-card-content>
+        <mat-card-actions>
+            <button mat-stroked-button color="primary" (click)="exportCategoriesXML()" style="margin-right: 10px;">
+                <mat-icon>code</mat-icon>
+                Baixar XML
+            </button>
+            <button mat-raised-button color="primary" (click)="exportCategoriesPDF()">
+                <mat-icon>picture_as_pdf</mat-icon>
+                Baixar PDF
+            </button>
+        </mat-card-actions>
+    </mat-card>
+</div>
