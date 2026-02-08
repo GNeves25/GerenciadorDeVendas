@@ -1,0 +1,16 @@
+.header {
+    display: flex;
+    align-items: center;
+}
+
+.header i {    
+    size: 100px;
+    margin-top: 10px;
+    margin-left: 50px;
+}
+
+.header .title {
+    font-size: 1.7rem;
+    margin-left: 100px;
+}
+
