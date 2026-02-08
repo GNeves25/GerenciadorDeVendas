@@ -1,0 +1,12 @@
+/Users/guilhermeneves/Documents/Git/GerenciadorDeVendas/BackEnd/GerenciadorDeVendas.Domain/obj/Debug/net9.0/GerenciadorDeVendas.Domain.csproj.AssemblyReference.cache
+/Users/guilhermeneves/Documents/Git/GerenciadorDeVendas/BackEnd/GerenciadorDeVendas.Domain/obj/Debug/net9.0/GerenciadorDeVendas.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/guilhermeneves/Documents/Git/GerenciadorDeVendas/BackEnd/GerenciadorDeVendas.Domain/obj/Debug/net9.0/GerenciadorDeVendas.Domain.AssemblyInfoInputs.cache
+/Users/guilhermeneves/Documents/Git/GerenciadorDeVendas/BackEnd/GerenciadorDeVendas.Domain/obj/Debug/net9.0/GerenciadorDeVendas.Domain.AssemblyInfo.cs
+/Users/guilhermeneves/Documents/Git/GerenciadorDeVendas/BackEnd/GerenciadorDeVendas.Domain/obj/Debug/net9.0/GerenciadorDeVendas.Domain.csproj.CoreCompileInputs.cache
+/Users/guilhermeneves/Documents/Git/GerenciadorDeVendas/BackEnd/GerenciadorDeVendas.Domain/bin/Debug/net9.0/GerenciadorDeVendas.Domain.deps.json
+/Users/guilhermeneves/Documents/Git/GerenciadorDeVendas/BackEnd/GerenciadorDeVendas.Domain/bin/Debug/net9.0/GerenciadorDeVendas.Domain.dll
+/Users/guilhermeneves/Documents/Git/GerenciadorDeVendas/BackEnd/GerenciadorDeVendas.Domain/bin/Debug/net9.0/GerenciadorDeVendas.Domain.pdb
+/Users/guilhermeneves/Documents/Git/GerenciadorDeVendas/BackEnd/GerenciadorDeVendas.Domain/obj/Debug/net9.0/GerenciadorDeVendas.Domain.dll
+/Users/guilhermeneves/Documents/Git/GerenciadorDeVendas/BackEnd/GerenciadorDeVendas.Domain/obj/Debug/net9.0/refint/GerenciadorDeVendas.Domain.dll
+/Users/guilhermeneves/Documents/Git/GerenciadorDeVendas/BackEnd/GerenciadorDeVendas.Domain/obj/Debug/net9.0/GerenciadorDeVendas.Domain.pdb
+/Users/guilhermeneves/Documents/Git/GerenciadorDeVendas/BackEnd/GerenciadorDeVendas.Domain/obj/Debug/net9.0/ref/GerenciadorDeVendas.Domain.dll

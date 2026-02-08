@@ -10,7 +10,7 @@ import { Product } from './product.model';
 
 export class ProductService {
 
-  baseUrl = 'http://localhost:65306/produto'
+  baseUrl = 'http://localhost:5000/api/produto'
 
   constructor(private snackBar: MatSnackBar, private http: HttpClient) { }
 

@@ -1,0 +1,15 @@
+/Users/guilhermeneves/Documents/Git/GerenciadorDeVendas/BackEnd/GerenciadorDeVendas.Application/obj/Debug/net9.0/GerenciadorDeVendas.Application.csproj.AssemblyReference.cache
+/Users/guilhermeneves/Documents/Git/GerenciadorDeVendas/BackEnd/GerenciadorDeVendas.Application/obj/Debug/net9.0/GerenciadorDeVendas.Application.GeneratedMSBuildEditorConfig.editorconfig
+/Users/guilhermeneves/Documents/Git/GerenciadorDeVendas/BackEnd/GerenciadorDeVendas.Application/obj/Debug/net9.0/GerenciadorDeVendas.Application.AssemblyInfoInputs.cache
+/Users/guilhermeneves/Documents/Git/GerenciadorDeVendas/BackEnd/GerenciadorDeVendas.Application/obj/Debug/net9.0/GerenciadorDeVendas.Application.AssemblyInfo.cs
+/Users/guilhermeneves/Documents/Git/GerenciadorDeVendas/BackEnd/GerenciadorDeVendas.Application/obj/Debug/net9.0/GerenciadorDeVendas.Application.csproj.CoreCompileInputs.cache
+/Users/guilhermeneves/Documents/Git/GerenciadorDeVendas/BackEnd/GerenciadorDeVendas.Application/bin/Debug/net9.0/GerenciadorDeVendas.Application.deps.json
+/Users/guilhermeneves/Documents/Git/GerenciadorDeVendas/BackEnd/GerenciadorDeVendas.Application/bin/Debug/net9.0/GerenciadorDeVendas.Application.dll
+/Users/guilhermeneves/Documents/Git/GerenciadorDeVendas/BackEnd/GerenciadorDeVendas.Application/bin/Debug/net9.0/GerenciadorDeVendas.Application.pdb
+/Users/guilhermeneves/Documents/Git/GerenciadorDeVendas/BackEnd/GerenciadorDeVendas.Application/bin/Debug/net9.0/GerenciadorDeVendas.Domain.dll
+/Users/guilhermeneves/Documents/Git/GerenciadorDeVendas/BackEnd/GerenciadorDeVendas.Application/bin/Debug/net9.0/GerenciadorDeVendas.Domain.pdb
+/Users/guilhermeneves/Documents/Git/GerenciadorDeVendas/BackEnd/GerenciadorDeVendas.Application/obj/Debug/net9.0/Gerencia.8E26A471.Up2Date
+/Users/guilhermeneves/Documents/Git/GerenciadorDeVendas/BackEnd/GerenciadorDeVendas.Application/obj/Debug/net9.0/GerenciadorDeVendas.Application.dll
+/Users/guilhermeneves/Documents/Git/GerenciadorDeVendas/BackEnd/GerenciadorDeVendas.Application/obj/Debug/net9.0/refint/GerenciadorDeVendas.Application.dll
+/Users/guilhermeneves/Documents/Git/GerenciadorDeVendas/BackEnd/GerenciadorDeVendas.Application/obj/Debug/net9.0/GerenciadorDeVendas.Application.pdb
+/Users/guilhermeneves/Documents/Git/GerenciadorDeVendas/BackEnd/GerenciadorDeVendas.Application/obj/Debug/net9.0/ref/GerenciadorDeVendas.Application.dll

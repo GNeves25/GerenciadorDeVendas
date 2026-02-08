@@ -10,20 +10,24 @@ using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Hosting;
 using Microsoft.Extensions.Logging;
-using ProjetoGerenciadorDeVendas.Api.Data;
-using ProjetoGerenciadorDeVendas.Api.Repositories;
-using ProjetoGerenciadorDeVendas.Api.Services;
+using GerenciadorDeVendas.Infrastructure.Data;
+using GerenciadorDeVendas.Domain.Interfaces;
+using GerenciadorDeVendas.Infrastructure.Repositories;
+using GerenciadorDeVendas.Application.Interfaces;
+using GerenciadorDeVendas.Application.Services;
 
 namespace ProjetoGerenciadorDeVendas.Api
 {
     public class Startup
     {
-        public Startup(IConfiguration configuration)
+        public Startup(IConfiguration configuration, IWebHostEnvironment environment)
         {
             Configuration = configuration;
+            Environment = environment;
         }
 
         public IConfiguration Configuration { get; }
+        public IWebHostEnvironment Environment { get; }
 
         // This method gets called by the runtime. Use this method to add services to the container.
         public void ConfigureServices(IServiceCollection services)
@@ -38,8 +42,11 @@ namespace ProjetoGerenciadorDeVendas.Api
                 });
             });
 
-            services.AddDbContext<GerenciadorDeVendasContext>(options =>
-            options.UseSqlServer(Configuration.GetConnectionString("GerenciadorDeVendasConnect")));
+            if (!Environment.IsEnvironment("Testing"))
+            {
+                services.AddDbContext<GerenciadorDeVendasContext>(options =>
+                options.UseNpgsql(Configuration.GetConnectionString("GerenciadorDeVendasConnect")));
+            }
 
             services.AddScoped<PopulaBanco>();
 

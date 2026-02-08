@@ -5,13 +5,14 @@ using System.Threading.Tasks;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
-using ProjetoGerenciadorDeVendas.Api.Data;
-using ProjetoGerenciadorDeVendas.Api.Models;
-using ProjetoGerenciadorDeVendas.Api.Services;
+using GerenciadorDeVendas.Infrastructure.Data;
+using GerenciadorDeVendas.Domain.Entities;
+using GerenciadorDeVendas.Application.Services;
+using GerenciadorDeVendas.Application.Interfaces;
 
 namespace ProjetoGerenciadorDeVendas.Api.Controllers
 {
-    [Route("[controller]")]
+    [Route("api/[controller]")]
     [ApiController]
     public class ProdutoController : ControllerBase
     {
@@ -77,15 +78,15 @@ namespace ProjetoGerenciadorDeVendas.Api.Controllers
         }
 
         [HttpDelete("{id}")]
-        public ActionResult<Produto> DeleteProduto(int id)
+        public async Task<ActionResult<Produto>> DeleteProduto(int id)
         {
-            var produto = _produtoService.FindByIdAsync(id);
+            var produto = await _produtoService.FindByIdAsync(id);
             if (produto == null)
             {
                 return NotFound();
             }
 
-            _produtoService.Remove(produto.Result);
+            _produtoService.Remove(produto);
 
             return Ok();
 

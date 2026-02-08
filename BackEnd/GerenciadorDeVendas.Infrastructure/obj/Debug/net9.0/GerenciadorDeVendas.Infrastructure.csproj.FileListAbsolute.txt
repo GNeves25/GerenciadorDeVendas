@@ -1,0 +1,17 @@
+/Users/guilhermeneves/Documents/Git/GerenciadorDeVendas/BackEnd/GerenciadorDeVendas.Infrastructure/obj/Debug/net9.0/GerenciadorDeVendas.Infrastructure.csproj.AssemblyReference.cache
+/Users/guilhermeneves/Documents/Git/GerenciadorDeVendas/BackEnd/GerenciadorDeVendas.Infrastructure/obj/Debug/net9.0/GerenciadorDeVendas.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/Users/guilhermeneves/Documents/Git/GerenciadorDeVendas/BackEnd/GerenciadorDeVendas.Infrastructure/obj/Debug/net9.0/GerenciadorDeVendas.Infrastructure.AssemblyInfoInputs.cache
+/Users/guilhermeneves/Documents/Git/GerenciadorDeVendas/BackEnd/GerenciadorDeVendas.Infrastructure/obj/Debug/net9.0/GerenciadorDeVendas.Infrastructure.AssemblyInfo.cs
+/Users/guilhermeneves/Documents/Git/GerenciadorDeVendas/BackEnd/GerenciadorDeVendas.Infrastructure/obj/Debug/net9.0/GerenciadorDeVendas.Infrastructure.csproj.CoreCompileInputs.cache
+/Users/guilhermeneves/Documents/Git/GerenciadorDeVendas/BackEnd/GerenciadorDeVendas.Infrastructure/bin/Debug/net9.0/GerenciadorDeVendas.Infrastructure.deps.json
+/Users/guilhermeneves/Documents/Git/GerenciadorDeVendas/BackEnd/GerenciadorDeVendas.Infrastructure/bin/Debug/net9.0/GerenciadorDeVendas.Infrastructure.runtimeconfig.json
+/Users/guilhermeneves/Documents/Git/GerenciadorDeVendas/BackEnd/GerenciadorDeVendas.Infrastructure/bin/Debug/net9.0/GerenciadorDeVendas.Infrastructure.dll
+/Users/guilhermeneves/Documents/Git/GerenciadorDeVendas/BackEnd/GerenciadorDeVendas.Infrastructure/bin/Debug/net9.0/GerenciadorDeVendas.Infrastructure.pdb
+/Users/guilhermeneves/Documents/Git/GerenciadorDeVendas/BackEnd/GerenciadorDeVendas.Infrastructure/bin/Debug/net9.0/GerenciadorDeVendas.Domain.dll
+/Users/guilhermeneves/Documents/Git/GerenciadorDeVendas/BackEnd/GerenciadorDeVendas.Infrastructure/bin/Debug/net9.0/GerenciadorDeVendas.Domain.pdb
+/Users/guilhermeneves/Documents/Git/GerenciadorDeVendas/BackEnd/GerenciadorDeVendas.Infrastructure/obj/Debug/net9.0/Gerencia.3F9154CC.Up2Date
+/Users/guilhermeneves/Documents/Git/GerenciadorDeVendas/BackEnd/GerenciadorDeVendas.Infrastructure/obj/Debug/net9.0/GerenciadorDeVendas.Infrastructure.dll
+/Users/guilhermeneves/Documents/Git/GerenciadorDeVendas/BackEnd/GerenciadorDeVendas.Infrastructure/obj/Debug/net9.0/refint/GerenciadorDeVendas.Infrastructure.dll
+/Users/guilhermeneves/Documents/Git/GerenciadorDeVendas/BackEnd/GerenciadorDeVendas.Infrastructure/obj/Debug/net9.0/GerenciadorDeVendas.Infrastructure.pdb
+/Users/guilhermeneves/Documents/Git/GerenciadorDeVendas/BackEnd/GerenciadorDeVendas.Infrastructure/obj/Debug/net9.0/GerenciadorDeVendas.Infrastructure.genruntimeconfig.cache
+/Users/guilhermeneves/Documents/Git/GerenciadorDeVendas/BackEnd/GerenciadorDeVendas.Infrastructure/obj/Debug/net9.0/ref/GerenciadorDeVendas.Infrastructure.dll
